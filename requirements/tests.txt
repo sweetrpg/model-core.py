@@ -8,11 +8,11 @@ asgiref==3.13.0
     # via -r requirements/tests.in
 blinker==1.9.0
     # via -r requirements/tests.in
-cachetools==8.0.2
+cachetools==8.0.3
     # via tox
 colorama==0.4.6
     # via tox
-coverage[toml]==7.17.4
+coverage[toml]==7.17.5
     # via
     #   coverage-badge
     #   pytest-cov
@@ -24,7 +24,7 @@ dnspython==2.9.2
     # via
     #   -r requirements/tests.in
     #   pymongo
-filelock==4.3.0
+filelock==4.3.2
     # via
     #   python-discovery
     #   tox
@@ -33,13 +33,13 @@ iniconfig==2.3.1
     # via pytest
 marshmallow==4.4.0
     # via -r requirements/pkg.in
-packaging==26.3
+packaging==26.4
     # via
     #   pyproject-api
     #   pytest
     #   tox
     #   virtualenv
-platformdirs==4.14.8
+platformdirs==4.14.9
     # via
     #   tox
     #   virtualenv
@@ -50,7 +50,7 @@ pluggy==1.7.0
     #   tox
 pygments==2.21.0
     # via pytest
-pymongo==4.20.1
+pymongo==4.20.2
     # via -r requirements/pkg.in
 pyproject-api==1.12.6
     # via tox
@@ -62,11 +62,11 @@ pytest==9.2.0
     #   pytest-ordering
 pytest-cov==7.1.0
     # via -r requirements/tests.in
-pytest-env==1.8.7
+pytest-env==1.8.8
     # via -r requirements/tests.in
 pytest-ordering==0.6
     # via -r requirements/tests.in
-python-discovery==1.9.6
+python-discovery==1.9.8
     # via
     #   tox
     #   virtualenv
@@ -78,9 +78,9 @@ sweetrpg-common==0.0.1
     # via -r requirements/pkg.in
 tomli-w==1.2.0
     # via tox
-tox==4.67.15
+tox==4.67.17
     # via -r requirements/tests.in
-virtualenv==21.15.12
+virtualenv==21.15.14
     # via tox
 
 # The following packages are considered to be unsafe in a requirements file:

@@ -10,11 +10,11 @@ annotated-doc==0.0.7
     # via typer
 annotated-types==0.8.0
     # via pydantic
-babel==2.18.0
+babel==2.19.0
     # via sphinx
 certifi==2026.11.20
     # via requests
-charset-normalizer==3.5.2
+charset-normalizer==3.5.3
     # via requests
 dnspython==2.9.2
     # via pymongo
@@ -37,7 +37,7 @@ marshmallow==4.4.0
     # via -r requirements/pkg.in
 mdurl==0.1.2
     # via markdown-it-py
-packaging==26.3
+packaging==26.4
     # via
     #   pallets-sphinx-themes
     #   sphinx
@@ -54,7 +54,7 @@ pygments==2.21.0
     #   rich
     #   sphinx
     #   sphinx-tabs
-pymongo==4.20.1
+pymongo==4.20.2
     # via -r requirements/pkg.in
 requests==2.34.2
     # via sphinx
@@ -100,7 +100,7 @@ sphinxcontrib-serializinghtml==2.0.0
     # via sphinx
 sweetrpg-common==0.0.1
     # via -r requirements/pkg.in
-typer==0.29.2
+typer==0.29.3
     # via rstcheck
 typing-extensions==4.16.0
     # via
