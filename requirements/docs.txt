@@ -23,7 +23,7 @@ docutils==0.23.1
     #   rstcheck-core
     #   sphinx
     #   sphinx-tabs
-idna==3.21
+idna==3.22
     # via requests
 imagesize==2.0.1
     # via sphinx
@@ -54,7 +54,7 @@ pygments==2.21.0
     #   rich
     #   sphinx
     #   sphinx-tabs
-pymongo==4.20.2
+pymongo==4.20.3
     # via -r requirements/pkg.in
 requests==2.34.2
     # via sphinx
