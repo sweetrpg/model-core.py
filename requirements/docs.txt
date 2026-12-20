@@ -18,7 +18,7 @@ charset-normalizer==3.5.3
     # via requests
 dnspython==2.9.2
     # via pymongo
-docutils==0.23.1
+docutils==0.23.2
     # via
     #   rstcheck-core
     #   sphinx
@@ -29,7 +29,7 @@ imagesize==2.0.1
     # via sphinx
 jinja2==3.1.6
     # via sphinx
-markdown-it-py==4.3.0
+markdown-it-py==4.4.0
     # via rich
 markupsafe==3.0.4
     # via jinja2
@@ -100,7 +100,7 @@ sphinxcontrib-serializinghtml==2.0.0
     # via sphinx
 sweetrpg-common==0.0.1
     # via -r requirements/pkg.in
-typer==0.29.3
+typer==0.29.5
     # via rstcheck
 typing-extensions==4.16.0
     # via
@@ -109,5 +109,5 @@ typing-extensions==4.16.0
     #   typing-inspection
 typing-inspection==0.4.5
     # via pydantic
-urllib3==2.8.0
+urllib3==2.8.1
     # via requests
