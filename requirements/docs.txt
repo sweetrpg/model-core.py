@@ -25,7 +25,7 @@ docutils==0.23.2
     #   sphinx-tabs
 idna==3.22
     # via requests
-imagesize==2.0.1
+imagesize==2.0.2
     # via sphinx
 jinja2==3.1.6
     # via sphinx
@@ -49,7 +49,7 @@ pydantic==2.14.4
     #   typer
 pydantic-core==2.50.5
     # via pydantic
-pygments==2.21.0
+pygments==2.21.1
     # via
     #   rich
     #   sphinx
@@ -100,7 +100,7 @@ sphinxcontrib-serializinghtml==2.0.0
     # via sphinx
 sweetrpg-common==0.0.1
     # via -r requirements/pkg.in
-typer==0.29.5
+typer==0.30.1
     # via rstcheck
 typing-extensions==4.16.0
     # via

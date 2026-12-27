@@ -12,7 +12,7 @@ cachetools==8.0.5
     # via tox
 colorama==0.4.6
     # via tox
-coverage[toml]==7.18.0
+coverage[toml]==7.18.1
     # via
     #   coverage-badge
     #   pytest-cov
@@ -48,7 +48,7 @@ pluggy==1.7.0
     #   pytest
     #   pytest-cov
     #   tox
-pygments==2.21.0
+pygments==2.21.1
     # via pytest
 pymongo==4.20.3
     # via -r requirements/pkg.in
@@ -66,11 +66,11 @@ pytest-env==1.11.2
     # via -r requirements/tests.in
 pytest-ordering==0.6
     # via -r requirements/tests.in
-python-discovery==1.9.15
+python-discovery==1.9.16
     # via
     #   tox
     #   virtualenv
-python-dotenv==1.2.4
+python-dotenv==1.2.5
     # via
     #   -r requirements/tests.in
     #   pytest-env

@@ -32,7 +32,7 @@ click==8.5.1
     #   pip-tools
 colorama==0.4.6
     # via tox
-coverage[toml]==7.18.0
+coverage[toml]==7.18.1
     # via
     #   coverage-badge
     #   pytest-cov
@@ -56,7 +56,7 @@ filelock==4.7.0
     #   virtualenv
 idna==3.22
     # via requests
-imagesize==2.0.1
+imagesize==2.0.2
     # via sphinx
 iniconfig==2.3.1
     # via pytest
@@ -105,7 +105,7 @@ pydantic==2.14.4
     #   typer
 pydantic-core==2.50.5
     # via pydantic
-pygments==2.21.0
+pygments==2.21.1
     # via
     #   pytest
     #   rich
@@ -131,11 +131,11 @@ pytest-env==1.11.2
     # via -r requirements/tests.in
 pytest-ordering==0.6
     # via -r requirements/tests.in
-python-discovery==1.9.15
+python-discovery==1.9.16
     # via
     #   tox
     #   virtualenv
-python-dotenv==1.2.4
+python-dotenv==1.2.5
     # via
     #   -r requirements/tests.in
     #   pytest-env
@@ -189,7 +189,7 @@ tomli-w==1.2.0
     # via tox
 tox==4.71.1
     # via -r requirements/tests.in
-typer==0.29.5
+typer==0.30.1
     # via rstcheck
 typing-extensions==4.16.0
     # via
